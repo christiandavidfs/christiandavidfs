@@ -1,24 +1,31 @@
-# Hola, soy Christian
+# Hi, I'm Christian
 
-Construyo IA local, agentes y herramientas para que las personas mayores vivan en casa con más compañía y seguridad.
+SDET (Software Development Engineer in Test) building local-first AI, agents and tools that help older adults live at home with more companionship and safety.
 
-## Proyectos destacados
+## Featured projects
 
-- **Bayit** *(privado)* — hogar local-first: domótica, voz privada, memoria local, reglas/flujos y detección de caídas con radar.
-- **[Noct](https://github.com/christiandavidfs/noct)** — integración Noctalia + Umbriel en Rust.
-- **[Soniverb](https://github.com/christiandavidfs/soniverb-releases)** — lector EPUB con voz neuronal offline y biblioteca local. *(Descargas oficiales)*
-- **[Cognitive Swarm](https://github.com/christiandavidfs/cognitive-swarm)** — sistema multi-agente de razonamiento.
-- **[Nyander](https://github.com/christiandavidfs/Nyander)** — utilidades web recientes.
-- **[esp32-diagnostico](https://github.com/christiandavidfs/esp32-diagnostico)** — diagnóstico de hardware ESP32-S3.
+- **Bayit** *(private)* — local-first home: domotics, private voice, local memory, rules/flows, and radar-based fall detection.
+- **[Noct](https://github.com/christiandavidfs/noct)** — Noctalia + Umbriel integration, effects and wallpaper modes in Rust.
+- **[Soniverb](https://github.com/christiandavidfs/soniverb-releases)** — offline neural-voice EPUB reader and local library. *(Official downloads)*
+- **[Cognitive Swarm](https://github.com/christiandavidfs/cognitive-swarm)** — multi-agent reasoning system.
+- **[Nyander](https://github.com/christiandavidfs/Nyander)** — recent web utilities.
+- **[esp32-diagnostico](https://github.com/christiandavidfs/esp32-diagnostico)** — ESP32-S3 hardware diagnostics.
 
-## En qué estoy ahora
+## Testing & SDET
 
-- IA local y privada para mayores: compañía conversacional, memoria y guardrails.
-- Home Assistant, ESPHome, Whisper/Piper, Ollama y automatización determinista.
-- Herramientas E2E y agentes: **Emet**, **BehavE2E**, decisiones continuas verificadas.
+- **Emet** *(private)* — E2E framework: one YAML locator repository, contract-locked engines and one import per layer.
+- **[BehavE2E](https://github.com/christiandavidfs/BehavE2E)** — behavior-driven E2E testing experiments.
+- **[asvs-runner](https://github.com/christiandavidfs/asvs-runner)** — ASVS-oriented security verification runner.
+- **[ValidateTables](https://github.com/christiandavidfs/ValidateTables)** — example validations between tables.
+
+## Current focus
+
+- Local, private AI for older adults: conversational companionship, memory and guardrails.
+- Home Assistant, ESPHome, Whisper/Piper, Ollama and deterministic automation.
+- AI-assisted testing: E2E frameworks, verified decision loops and embedded diagnostics.
 
 ## Stack
 
-Python · TypeScript · Rust · Dart · C/C++ · Home Assistant · ESPHome · Ollama · Docker
+Python · TypeScript · Rust · Dart · C/C++ · Home Assistant · ESPHome · Ollama · Docker · E2E testing
 
-> Este perfil es una selección pública. Mi panel completo de proyectos (incluidos los privados) lo mantengo en local.
+> This profile is a curated public selection. My full project dashboard, including private repositories, is kept locally.
